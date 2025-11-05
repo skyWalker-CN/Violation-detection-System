@@ -1,0 +1,72 @@
+[
+  {
+    "type": "no_helmet",
+    "confidence": 0.9814218282699585,
+    "timestamp": "2025-11-04 16:28:03",
+    "description": "检测到未戴头盔 (置信度: 0.98)",
+    "image_path": "violation_history\\no_helmet_20251104_162803.jpg"
+  },
+  {
+    "type": "no_helmet",
+    "confidence": 0.9832587242126465,
+    "timestamp": "2025-11-04 16:28:13",
+    "description": "检测到未戴头盔 (置信度: 0.98)",
+    "image_path": ""
+  },
+  {
+    "type": "smoking",
+    "confidence": 0.5515838265419006,
+    "timestamp": "2025-11-04 16:28:14",
+    "description": "检测到吸烟行为 (置信度: 0.55)",
+    "image_path": "violation_history\\smoking_20251104_162814.jpg"
+  },
+  {
+    "type": "smoking",
+    "confidence": 0.7359737753868103,
+    "timestamp": "2025-11-04 16:28:25",
+    "description": "检测到吸烟行为 (置信度: 0.74)",
+    "image_path": ""
+  },
+  {
+    "type": "no_helmet",
+    "confidence": 0.3352413773536682,
+    "timestamp": "2025-11-04 16:28:26",
+    "description": "检测到未戴头盔 (置信度: 0.34)",
+    "image_path": ""
+  },
+  {
+    "type": "smoking",
+    "confidence": 0.5508950352668762,
+    "timestamp": "2025-11-04 16:28:38",
+    "description": "检测到吸烟行为 (置信度: 0.55)",
+    "image_path": ""
+  },
+  {
+    "type": "no_helmet",
+    "confidence": 0.5404347777366638,
+    "timestamp": "2025-11-04 16:28:41",
+    "description": "检测到未戴头盔 (置信度: 0.54)",
+    "image_path": ""
+  },
+  {
+    "type": "smoking",
+    "confidence": 0.5416306257247925,
+    "timestamp": "2025-11-04 16:28:49",
+    "description": "检测到吸烟行为 (置信度: 0.54)",
+    "image_path": ""
+  },
+  {
+    "type": "no_helmet",
+    "confidence": 0.46639424562454224,
+    "timestamp": "2025-11-04 16:28:52",
+    "description": "检测到未戴头盔 (置信度: 0.47)",
+    "image_path": ""
+  },
+  {
+    "type": "no_helmet",
+    "confidence": 0.9881407022476196,
+    "timestamp": "2025-11-04 16:29:11",
+    "description": "检测到未戴头盔 (置信度: 0.99)",
+    "image_path": ""
+  }
+]

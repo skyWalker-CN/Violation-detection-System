@@ -1,0 +1,74 @@
+# 违规行为检测识别系统 - 配置文件
+
+# 相机设置
+camera:
+  source: 0  # 相机源：0=默认相机，1=外部USB相机，或视频文件路径
+  width: 1280
+  height: 720
+  fps: 30
+
+# 模型路径
+models:
+  smoking: "models/smoking_best.pt"  # 吸烟检测模型
+  helmet: "models/helmet_best.pt"    # 头盔检测模型
+
+# 检测置信度阈值
+confidence:
+  smoking: 0.5   # 吸烟检测置信度阈值 (0.0-1.0)
+  helmet: 0.5    # 头盔检测置信度阈值 (0.0-1.0)
+
+# 目标跟踪设置
+tracking:
+  disappear_timeout: 20.0  # 目标消失超时时间（秒）
+  cleanup_interval: 5.0    # 清理间隔（秒）
+
+# 警报冷却时间（秒）
+alert_cooldown:
+  smoking: 10.0   # 吸烟警报冷却时间
+  helmet: 10.0    # 头盔警报冷却时间
+
+# 截图设置
+screenshot:
+  enabled: true
+  interval: 60  # 同类型违规截图间隔（秒）
+  folder: "violation_history"
+  quality: 95   # JPEG 质量 (0-100)
+
+# 日志设置
+logging:
+  enabled: true
+  file: "violation_alerts.json"
+  max_size: 10485760  # 最大日志文件大小（字节，默认10MB）
+
+# 显示设置
+display:
+  show_window: true      # 是否显示实时画面
+  window_name: "Violation Detection System - Live Feed"
+  show_fps: true         # 显示帧率
+  show_timestamp: true   # 显示时间戳
+  show_info: true        # 显示系统信息
+  
+# 颜色设置（BGR格式）
+colors:
+  smoking: [0, 0, 255]      # 红色
+  no_helmet: [0, 165, 255]  # 橙色
+  text: [255, 255, 255]     # 白色
+  info: [0, 255, 0]         # 绿色
+
+# 字体设置
+font:
+  path: "C:/Windows/Fonts/msyh.ttc"  # 中文字体路径
+  size: 20
+  thickness: 2
+
+# 性能设置
+performance:
+  use_gpu: true          # 使用GPU加速
+  gpu_device: 0          # GPU设备编号
+  num_threads: 4         # CPU线程数
+  
+# 高级设置
+advanced:
+  save_raw_detections: false  # 保存原始检测结果
+  debug_mode: false           # 调试模式
+  verbose: true               # 详细输出
